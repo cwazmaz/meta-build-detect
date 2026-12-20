@@ -1,14 +1,14 @@
 {
-  "1017056034060560": {
+  "4637891636426569": {
     "channelName": "live",
-    "channelId": "1017056034060560",
+    "channelId": "4637891636426569",
     "versionCode": "vundefined",
     "versionName": "undefined"
   },
-  "1405973604670731": {
+  "2480303122497833": {
     "channelName": "beta",
-    "channelId": "1405973604670731",
-    "versionCode": "v1",
-    "versionName": "0.1.0"
+    "channelId": "2480303122497833",
+    "versionCode": "v3",
+    "versionName": "0.0.1"
   }
 }
